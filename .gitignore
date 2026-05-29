@@ -1,0 +1,99 @@
+# ============================================================
+# macOS
+# ============================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# ============================================================
+# Android
+# ============================================================
+*.iml
+.gradle/
+Android/local.properties
+Android/.idea/caches/
+Android/.idea/libraries/
+Android/.idea/modules.xml
+Android/.idea/workspace.xml
+Android/.idea/navEditor.xml
+Android/.idea/assetWizardSettings.xml
+Android/.idea/shelf/
+Android/build/
+Android/app/build/
+Android/captures/
+Android/.externalNativeBuild/
+Android/.cxx/
+
+# Fichiers sensibles Android
+Android/google-services.json
+Android/**/*.jks
+Android/**/*.keystore
+Android/**/*.key
+
+# ============================================================
+# iOS / Xcode
+# ============================================================
+IOS/xcuserdata/
+IOS/**/*.xcuserstate
+IOS/**/*.xcuserdata/
+IOS/DerivedData/
+IOS/.build/
+IOS/Pods/
+IOS/Podfile.lock
+IOS/*.ipa
+IOS/*.dSYM.zip
+IOS/*.dSYM
+IOS/*.hmap
+IOS/*.moved-aside
+IOS/*.xccheckout
+
+# Fichiers sensibles iOS
+IOS/GoogleService-Info.plist
+IOS/**/GoogleService-Info.plist
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+.pytest_cache/
+
+# ============================================================
+# Web
+# ============================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.parcel-cache/
+dist/
+
+# ============================================================
+# IDE
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ============================================================
+# Sécurité — ne jamais commiter
+# ============================================================
+*.env
+*.env.local
+*.env.production
+secrets/
+credentials/
